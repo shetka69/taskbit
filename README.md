@@ -1,5 +1,7 @@
 # Taskbit
 
+[Открыть сайт на GitHub Pages](https://shetka69.github.io/taskbit/)
+
 Список задач на русском языке с дневной и вечерней темами.
 
 ![Интерфейс Taskbit](preview.jpg)
